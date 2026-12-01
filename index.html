@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Find Seneca R-7 school calendars, meal menus, parent portals, handbooks, and family support in one place.">
+  <meta name="theme-color" content="#41121d">
+  <title>Family Resources | Seneca R-7 School District</title>
+  <link rel="icon" href="assets/seneca-logo.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="utility">
+      <div class="wrap utility-inner">
+        <a href="https://www.senecar7.com">District website</a>
+        <a href="https://sr7portal.com/resources">Staff resources</a>
+      </div>
+    </div>
+    <div class="wrap masthead">
+      <a class="brand" href="./">
+        <img src="assets/seneca-logo.png" width="51" height="51" alt="">
+        <span><strong>Seneca R-7</strong> <small>School District</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation" hidden><span class="icon" aria-hidden="true">menu</span> Menu</button>
+      <nav class="primary-nav" id="primary-navigation" aria-label="Main navigation">
+        <a href="#main" aria-current="page">Family Resources</a>
+        <a href="#directory">Resource Directory</a>
+        <a href="https://www.senecar7.com/schools">Schools</a>
+        <a class="contact-link" href="#contact">Contact Us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-image">
+        <img src="assets/seneca-valley.webp" alt="Sunrise over Seneca, Missouri, with the school campus in the foreground" fetchpriority="high">
+        <span class="photo-caption"><span class="icon" aria-hidden="true">location_on</span> Seneca, Missouri</span>
+      </div>
+      <div class="wrap">
+        <div class="hero-content">
+          <p class="hero-motto">Every child. Every day. Whatever it takes.</p>
+          <h1 id="page-title">Family<br class="desktop-break"> Resources</h1>
+          <p class="hero-description">Find school calendars, meal menus, parent portals, and family support in one place.</p>
+          <div class="search" data-search-interface hidden>
+            <form class="search-form" role="search">
+              <label class="sr-only" for="resource-search">Search family resources</label>
+              <span class="icon" aria-hidden="true">search</span>
+              <input type="search" id="resource-search" name="q" placeholder="Try “lunch menu” or “grades”" autocomplete="off" aria-controls="search-results">
+              <button type="submit">Search</button>
+            </form>
+            <div class="search-results" id="search-results" hidden>
+              <p class="search-count" role="status" aria-live="polite"></p>
+              <ul class="search-list"></ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-section" aria-labelledby="quick-title">
+      <div class="wrap">
+        <div class="section-heading quick-heading">
+          <h2 id="quick-title">Quick links</h2>
+          <a href="#directory">Browse the resource directory</a>
+        </div>
+        <div class="quick-grid">
+          <a class="quick-card" data-search="schedule holidays breaks days off" href="https://www.senecar7.com/calendar"><span class="quick-icon"><span class="icon" aria-hidden="true">calendar_month</span></span><span><strong>District Calendar</strong><small>School events and important dates.</small></span></a>
+          <a class="quick-card" data-search="cafeteria nutrition meals food service lunch" href="https://www.senecar7.com/food"><span class="quick-icon"><span class="icon" aria-hidden="true">restaurant</span></span><span><strong>Food Menus</strong><small>Breakfast and lunch menus.</small></span></a>
+          <a class="quick-card" data-search="school supplies teacherlists" href="https://app.teacherlists.com/districts/1000213677-seneca-r7-school-district"><span class="quick-icon"><span class="icon" aria-hidden="true">checklist</span></span><span><strong>School Supply Lists</strong><small>Find supplies by school and grade.</small></span></a>
+          <a class="quick-card" data-search="parent square communication portal notifications announcements" href="https://www.parentsquare.com/"><span class="quick-icon"><span class="icon" aria-hidden="true">chat_bubble</span></span><span><strong>ParentSquare</strong><small>School updates and messages.</small></span></a>
+          <a class="quick-card" data-search="parent portal campus parent student records login report cards" href="https://senecar7mo.infinitecampus.org/campus/portal/parents/senecar7.jsp?status=login"><span class="quick-icon"><span class="icon" aria-hidden="true">person</span></span><span><strong>Infinite Campus</strong><small>Check grades and attendance.</small></span></a>
+          <a class="quick-card" data-search="learning management login parent observer homework" href="https://senecar7.instructure.com/login/canvas"><span class="quick-icon"><span class="icon" aria-hidden="true">monitor</span></span><span><strong>Canvas</strong><small>Classes, assignments, and coursework.</small></span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="directory" id="directory" aria-labelledby="directory-title">
+      <div class="wrap">
+        <div class="section-heading directory-heading"><h2 id="directory-title">Resource directory</h2></div>
+        <div class="directory-layout">
+          <nav class="topic-nav" aria-label="Resource categories">
+            <h3>Browse by topic</h3>
+            <a href="#handbooks">School handbooks</a>
+            <a href="#learning-tools">Learning tools &amp; tech help</a>
+            <a href="#family-support">Family &amp; community support</a>
+            <a href="#safety">Safety &amp; student rights</a>
+            <a href="#online-courses">Online learning (MOCAP)</a>
+            <a href="#forms-data">Forms, maps &amp; school data</a>
+          </nav>
+          <div class="directory-content">
+            <section class="resource-section" id="handbooks" aria-labelledby="handbooks-title">
+          <div class="resource-heading">
+            <span class="icon" aria-hidden="true">book_2</span>
+            <div><h3 id="handbooks-title">School handbooks</h3><p>Find the posted handbook for your school. For a newer edition, <a data-search="school office contact" href="https://www.senecar7.com/contact">contact your school</a>.</p></div>
+          </div>
+          <div class="resource-grid"><a class="resource-link" data-search="student handbook rules policies" href="https://www.senecar7.com/_files/ugd/c7103c_b0b5e707716d421c82072487aaa3182e.pdf"><span>High School handbook</span><span class="link-kind">PDF</span></a>
+<a class="resource-link" data-search="student handbook rules policies" href="https://www.senecar7.com/_files/ugd/c7103c_2bff539c6adc4e089994fbb9fc0644cb.pdf"><span>Junior High handbook</span><span class="link-kind">PDF</span></a>
+<a class="resource-link" data-search="student handbook rules policies" href="https://www.senecar7.com/_files/ugd/c7103c_11343961b4044344b24adaaca71ecb9a.pdf"><span>Intermediate handbook</span><span class="link-kind">PDF</span></a>
+<a class="resource-link" data-search="student handbook rules policies" href="https://www.senecar7.com/_files/ugd/c7103c_b75cf90ca0424a9e9a583200d0b6cb08.pdf"><span>Elementary handbook</span><span class="link-kind">PDF</span></a></div>
+        </section>
+<section class="resource-section" id="learning-tools" aria-labelledby="learning-tools-title">
+          <div class="resource-heading">
+            <span class="icon" aria-hidden="true">laptop</span>
+            <div><h3 id="learning-tools-title">Learning tools & tech help</h3><p>Open student learning apps and find setup guides.</p></div>
+          </div>
+          <div class="resource-grid"><a class="resource-link" data-search="apps single sign on student login" href="https://clever.com/oauth/authorize?channel=clever&amp;client_id=4c63c1cf623dce82caac&amp;confirmed=true&amp;district_id=5f1a2046ceeafe0001b2cd17&amp;redirect_uri=https%3A%2F%2Fclever.com%2Fin%2Fauth_callback&amp;response_type=code&amp;state=4f3fa746884967abbb88f9ec8d2ae6a12fd1a03286186e912ec76221c719a61f"><span>Clever</span></a>
+<a class="resource-link" data-search="iready assessments practice login" href="https://login.i-ready.com/"><span>i-Ready</span></a>
+<a class="resource-link" data-search="pairing code account observer information" href="https://www.senecar7.com/_files/ugd/c7103c_5cfcaa8d58ef4076bd852ad48912e6f3.pdf"><span>Canvas parent observer guide</span><span class="link-kind">PDF</span></a>
+<a class="resource-link" data-search="iready devices" href="https://www.senecar7.com/_files/ugd/c7103c_b91b4f7ebf0743c2a9c7e3516e9813cb.pdf"><span>i-Ready system requirements</span><span class="link-kind">PDF</span></a>
+<a class="resource-link" data-search="iready help login fix" href="https://www.senecar7.com/_files/ugd/c7103c_0e67a84e692e48dda443a6d5a0edbb1b.pdf"><span>i-Ready FAQs and troubleshooting</span><span class="link-kind">PDF</span></a></div>
+        </section>
+<section class="resource-section" id="family-support" aria-labelledby="family-support-title">
+          <div class="resource-heading">
+            <span class="icon" aria-hidden="true">groups</span>
+            <div><h3 id="family-support-title">Family & community support</h3><p>Connect with local programs, the PTO, and school support services.</p></div>
+          </div>
+          <div class="resource-grid"><a class="resource-link" data-search="early childhood parent education" href="https://www.senecar7.com/pat"><span>Parents as Teachers</span></a>
+<a class="resource-link" data-search="community support donations" href="https://www.facebook.com/BrightFuturesSeneca"><span>Bright Futures Seneca</span><span class="link-kind">Facebook</span></a>
+<a class="resource-link" data-search="parent teacher organization volunteer" href="https://www.facebook.com/profile.php?id=100064617524845"><span>Seneca PTO</span><span class="link-kind">Facebook</span></a>
+<a class="resource-link" data-search="homeless students housing McKinney Vento" href="https://www.senecar7.com/homeless"><span>Support for students experiencing homelessness</span></a>
+<a class="resource-link" data-search="trauma informed schools Missouri" href="https://dese.mo.gov/college-career-readiness/school-counseling/traumainformed"><span>Trauma-informed schools</span></a></div>
+        </section>
+<section class="resource-section" id="safety" aria-labelledby="safety-title">
+          <div class="resource-heading">
+            <span class="icon" aria-hidden="true">shield</span>
+            <div><h3 id="safety-title">Safety & student rights</h3><p>Find reporting options, district policies, and information on student privacy.</p></div>
+          </div>
+          <div class="notice"><div><h4>Report bullying</h4><p>Each school’s handbook explains its bullying procedures. You can also report bullying through Missouri’s Courage2Report program.</p></div><a class="button" data-search="bullying report safety concern anonymous hotline" href="https://www.courage2reportmo.com/c2r/submit">Go to Courage2Report</a></div>
+          <div class="resource-grid"><a class="resource-link" data-search="school board policy bullying" href="https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=331&amp;revid=vUjhIIZ7ns9dCVMjqslshUB2Q==&amp;PSID="><span>District anti-bullying policy</span></a>
+<a class="resource-link" data-search="shelter storm tornado" href="https://www.senecar7.com/_files/ugd/c7103c_ef49c8d13368450f99ceb52de871e07f.pdf"><span>Community safe room information</span><span class="link-kind">PDF</span></a>
+<a class="resource-link" data-search="family educational rights privacy act" href="https://studentprivacy.ed.gov/ferpa"><span>Student records and privacy (FERPA)</span></a>
+<a class="resource-link" data-search="FERPA federal student privacy" href="https://studentprivacy.ed.gov/?src=fpco"><span>U.S. Department of Education student privacy site</span></a>
+<a class="resource-link" data-search="AOS special education section 504 ADA" href="https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=331&amp;revid=A2Sx5MdNFc2p0lqsZmvzslshA==&amp;PSID="><span>Accommodations for students with disabilities</span></a>
+<a class="resource-link" data-search="safety protocols" href="https://www.senecar7.com/safety"><span>District school safety</span></a></div>
+          <div class="detail-block"><h4>Title IX</h4><p>Title IX bars sex discrimination in education programs and activities that get federal funding. The U.S. Department of Education explains your rights and how to file a complaint.</p>
+          <a class="resource-link" data-search="sex based discrimination harassment civil rights report" href="https://www.ed.gov/laws-and-policy/civil-rights-laws/title-ix-and-sex-discrimination"><span>Understanding Title IX and filing a complaint</span></a></div>
+        </section>
+<section class="resource-section" id="online-courses" aria-labelledby="online-courses-title">
+          <div class="resource-heading">
+            <span class="icon" aria-hidden="true">school</span>
+            <div><h3 id="online-courses-title">Online learning (MOCAP)</h3><p>Missouri Course Access and Virtual School Program</p></div>
+          </div>
+          <p class="section-copy">MOCAP offers online K–12 courses through approved providers. Contact your school counselor to discuss which courses fit your student’s needs. Seneca R-7 handles registration and payment for eligible students under <a data-search="MOCAP Missouri statute law" href="https://revisor.mo.gov/main/OneSection.aspx?section=161.670">Missouri law (RSMo 161.670)</a> and School Board Policy IGCD.</p>
+          <div class="resource-grid"><a class="resource-link" data-search="virtual accredited online school state program" href="https://mocap.mo.gov/"><span>Missouri MOCAP website</span></a>
+<a class="resource-link" data-search="virtual classes" href="https://mocap.mo.gov/catalog/"><span>MOCAP course catalogs and providers</span></a>
+<a class="resource-link" data-search="online enrollment directions" href="https://www.senecar7.com/_files/ugd/c7103c_3ac08d5d4c2a4458830d2ecbeaa335e9.pdf"><span>District MOCAP guidance</span><span class="link-kind">PDF</span></a>
+<a class="resource-link" data-search="MOCAP enroll fulltime full time" href="https://www.senecar7.com/_files/ugd/c7103c_8158dc21331b4bb9bf3d51db383d125f.pdf"><span>Full-time enrollment</span><span class="link-kind">PDF</span></a>
+<a class="resource-link" data-search="virtual enrollment application" href="https://www.senecar7.com/_files/ugd/c7103c_8ce55bb4ba534c2382dd467f0ebecfc6.pdf"><span>Enroll in MOCAP</span><span class="link-kind">PDF</span></a></div>
+          <div class="detail-block"><h4>Talk to your school counselor</h4>
+            <ul class="counselor-list"><li><span>High School</span><a data-search="High School MOCAP phone" href="tel:+14177763926" aria-label="High School, 417-776-3926">417-776-3926</a></li>
+<li><span>Junior High</span><a data-search="Junior High MOCAP phone" href="tel:+14177763911" aria-label="Junior High, 417-776-3911">417-776-3911</a></li>
+<li><span>Intermediate</span><a data-search="Intermediate MOCAP phone" href="tel:+14177767961" aria-label="Intermediate, 417-776-7961">417-776-7961</a></li>
+<li><span>Elementary</span><a data-search="Elementary MOCAP phone" href="tel:+14177762785" aria-label="Elementary, 417-776-2785">417-776-2785</a></li></ul>
+          </div>
+        </section>
+<section class="resource-section" id="forms-data" aria-labelledby="forms-data-title">
+          <div class="resource-heading">
+            <span class="icon" aria-hidden="true">query_stats</span>
+            <div><h3 id="forms-data-title">Forms, maps & school data</h3><p>Find district forms, campus locations, and public school data.</p></div>
+          </div>
+          <div class="resource-grid"><a class="resource-link" data-search="homeschool declaration form homeschooling" href="https://www.senecar7.com/_files/ugd/c7103c_f77f4ff2fbc24a68a0767b9e158edcc2.pdf"><span>Home school declaration form</span><span class="link-kind">PDF</span></a>
+<a class="resource-link" data-search="school closures snow days remote class purpose expectations" href="https://www.senecar7.com/_files/ugd/c7103c_5aa4d88b0a6d46289d65c3eda637aa55.pdf"><span>Alternative Methods of Instruction (AMI)</span><span class="link-kind">PDF</span></a>
+<a class="resource-link" data-search="directions map campuses" href="https://maps.app.goo.gl/8X4CZ5twN3w2sVGs8"><span>District map</span></a>
+<a class="resource-link" data-search="school performance Missouri DESE assessments district data" href="https://apps.dese.mo.gov/MCDS/home.aspx?categoryid=14&amp;view=2"><span>District report card</span></a>
+<a class="resource-link" data-search="school district data DESE state of Missouri MCDS" href="https://apps.dese.mo.gov/MCDS/Home.aspx"><span>Missouri district data</span></a>
+<a class="resource-link" data-search="school data NCES public school profile" href="https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?Search=1&amp;DistrictID=2927900&amp;ID=292790001719"><span>High School data</span></a>
+<a class="resource-link" data-search="school data NCES public school profile" href="https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?Search=1&amp;DistrictID=2927900&amp;ID=292790002446"><span>Junior High data</span></a>
+<a class="resource-link" data-search="school data NCES public school profile" href="https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?Search=1&amp;DistrictID=2927900&amp;ID=292790003164"><span>Intermediate data</span></a>
+<a class="resource-link" data-search="school data NCES public school profile" href="https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?Search=1&amp;DistrictID=2927900&amp;ID=292790001717"><span>Elementary data</span></a>
+<a class="resource-link" data-search="school data NCES public school profile" href="https://nces.ed.gov/ccd/schoolsearch/school_detail.asp?Search=1&amp;DistrictID=2927900&amp;ID=292790003303"><span>Early Childhood data</span></a></div>
+        </section>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact" class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <section aria-labelledby="contact-title" class="footer-contact">
+          <h2 id="contact-title">Need help finding something?</h2>
+          <p>Contact your school or call the district office.</p>
+          <a href="https://www.senecar7.com/contact" class="footer-button" data-search="directory campus contacts phone email office">School and district contacts</a>
+        </section>
+        <section class="footer-group" aria-labelledby="district-office">
+          <h3 id="district-office">District office</h3>
+          <address>
+            <a data-search="address district office directions location" href="https://goo.gl/maps/KSFnWLGppuZ4w3Cw7">914 Frisco St.<br>Seneca, MO 64865</a>
+            <a data-search="district office phone" href="tel:+14177763426">417-776-3426</a>
+            <span>Fax 417-776-2177</span>
+          </address>
+        </section>
+        <nav class="footer-group" aria-label="School websites">
+          <h3>Our schools</h3>
+          <a data-search="campus school High School" href="https://www.senecar7.com/hs">High School</a>
+<a data-search="campus school Junior High" href="https://www.senecar7.com/jh">Junior High</a>
+<a data-search="campus school Intermediate" href="https://www.senecar7.com/intermediate">Intermediate</a>
+<a data-search="campus school Elementary" href="https://www.senecar7.com/elementary">Elementary</a>
+<a data-search="campus school Early Childhood" href="https://www.senecar7.com/ec">Early Childhood</a>
+        </nav>
+        <nav class="footer-group" aria-label="More district links">
+          <h3>District links</h3>
+          <a href="https://www.senecar7.com/athletics" data-search="district sports teams">Athletics</a>
+          <a href="https://senecar7.tedk12.com/hire/index.aspx" data-search="district jobs careers employment">Careers</a>
+          <a href="https://www.senecar7.com/_files/ugd/c7103c_373d3e10dc164b06867b7049a43306e7.pdf" data-search="teacher pay salaries">Teacher salary schedule (PDF)</a>
+          <a href="https://www.senecar7.com/family">Original family resources</a>
+          <a href="https://twitter.com/SchoolsSeneca" data-search="district social media twitter x">Seneca Schools on X</a>
+        </nav>
+      </div>
+      <div class="footer-bottom"><span>© Seneca R-7 School District</span><a href="https://www.senecar7.com">Visit senecar7.com</a></div>
+    </div>
+  </footer>
+</body>
+</html>
