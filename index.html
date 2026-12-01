@@ -16,6 +16,7 @@
     <div class="utility">
       <div class="wrap utility-inner">
         <a href="https://www.senecar7.com">District website</a>
+        <a href="#accessibility">Accessibility</a>
         <a href="https://sr7portal.com/resources">Staff resources</a>
       </div>
     </div>
@@ -34,7 +35,7 @@
     </div>
   </header>
 
-  <main id="main">
+  <main id="main" tabindex="-1">
     <section class="hero" aria-labelledby="page-title">
       <div class="hero-image">
         <img src="assets/seneca-valley.webp" alt="Sunrise over Seneca, Missouri, with the school campus in the foreground" fetchpriority="high">
@@ -52,8 +53,9 @@
               <input type="search" id="resource-search" name="q" placeholder="Try “lunch menu” or “grades”" autocomplete="off" aria-controls="search-results">
               <button type="submit">Search</button>
             </form>
+            <p class="sr-only" role="status" id="search-announcement"></p>
             <div class="search-results" id="search-results" hidden>
-              <p class="search-count" role="status" aria-live="polite"></p>
+              <p class="search-count"></p>
               <ul class="search-list"></ul>
             </div>
           </div>
@@ -78,7 +80,7 @@
       </div>
     </section>
 
-    <section class="directory" id="directory" aria-labelledby="directory-title">
+    <section class="directory" id="directory" tabindex="-1" aria-labelledby="directory-title">
       <div class="wrap">
         <div class="section-heading directory-heading"><h2 id="directory-title">Resource directory</h2></div>
         <div class="directory-layout">
@@ -92,28 +94,28 @@
             <a href="#forms-data">Forms, maps &amp; school data</a>
           </nav>
           <div class="directory-content">
-            <section class="resource-section" id="handbooks" aria-labelledby="handbooks-title">
+            <section class="resource-section" id="handbooks" tabindex="-1" aria-labelledby="handbooks-title">
           <div class="resource-heading">
             <span class="icon" aria-hidden="true">book_2</span>
-            <div><h3 id="handbooks-title">School handbooks</h3><p>Find the posted handbook for your school. For a newer edition, <a data-search="school office contact" href="https://www.senecar7.com/contact">contact your school</a>.</p></div>
+            <div><h3 id="handbooks-title">School handbooks</h3><p>Find the posted handbook for your school. For a newer edition, <a data-search="school office contact" href="https://www.senecar7.com/contact">contact your school</a>. If a handbook is difficult to read, <a href="#accessibility">request an accessible copy</a>.</p></div>
           </div>
           <div class="resource-grid"><a class="resource-link" data-search="student handbook rules policies" href="https://www.senecar7.com/_files/ugd/c7103c_b0b5e707716d421c82072487aaa3182e.pdf"><span>High School handbook</span><span class="link-kind">PDF</span></a>
 <a class="resource-link" data-search="student handbook rules policies" href="https://www.senecar7.com/_files/ugd/c7103c_2bff539c6adc4e089994fbb9fc0644cb.pdf"><span>Junior High handbook</span><span class="link-kind">PDF</span></a>
 <a class="resource-link" data-search="student handbook rules policies" href="https://www.senecar7.com/_files/ugd/c7103c_11343961b4044344b24adaaca71ecb9a.pdf"><span>Intermediate handbook</span><span class="link-kind">PDF</span></a>
 <a class="resource-link" data-search="student handbook rules policies" href="https://www.senecar7.com/_files/ugd/c7103c_b75cf90ca0424a9e9a583200d0b6cb08.pdf"><span>Elementary handbook</span><span class="link-kind">PDF</span></a></div>
         </section>
-<section class="resource-section" id="learning-tools" aria-labelledby="learning-tools-title">
+<section class="resource-section" id="learning-tools" tabindex="-1" aria-labelledby="learning-tools-title">
           <div class="resource-heading">
             <span class="icon" aria-hidden="true">laptop</span>
             <div><h3 id="learning-tools-title">Learning tools & tech help</h3><p>Open student learning apps and find setup guides.</p></div>
           </div>
           <div class="resource-grid"><a class="resource-link" data-search="apps single sign on student login" href="https://clever.com/oauth/authorize?channel=clever&amp;client_id=4c63c1cf623dce82caac&amp;confirmed=true&amp;district_id=5f1a2046ceeafe0001b2cd17&amp;redirect_uri=https%3A%2F%2Fclever.com%2Fin%2Fauth_callback&amp;response_type=code&amp;state=4f3fa746884967abbb88f9ec8d2ae6a12fd1a03286186e912ec76221c719a61f"><span>Clever</span></a>
 <a class="resource-link" data-search="iready assessments practice login" href="https://login.i-ready.com/"><span>i-Ready</span></a>
-<a class="resource-link" data-search="pairing code account observer information" href="https://www.senecar7.com/_files/ugd/c7103c_5cfcaa8d58ef4076bd852ad48912e6f3.pdf"><span>Canvas parent observer guide</span><span class="link-kind">PDF</span></a>
+<a class="resource-link" data-search="pairing code account observer information" href="resource-guides.html#canvas"><span>Canvas parent observer guide</span></a>
 <a class="resource-link" data-search="iready devices" href="https://www.senecar7.com/_files/ugd/c7103c_b91b4f7ebf0743c2a9c7e3516e9813cb.pdf"><span>i-Ready system requirements</span><span class="link-kind">PDF</span></a>
 <a class="resource-link" data-search="iready help login fix" href="https://www.senecar7.com/_files/ugd/c7103c_0e67a84e692e48dda443a6d5a0edbb1b.pdf"><span>i-Ready FAQs and troubleshooting</span><span class="link-kind">PDF</span></a></div>
         </section>
-<section class="resource-section" id="family-support" aria-labelledby="family-support-title">
+<section class="resource-section" id="family-support" tabindex="-1" aria-labelledby="family-support-title">
           <div class="resource-heading">
             <span class="icon" aria-hidden="true">groups</span>
             <div><h3 id="family-support-title">Family & community support</h3><p>Connect with local programs, the PTO, and school support services.</p></div>
@@ -124,7 +126,7 @@
 <a class="resource-link" data-search="homeless students housing McKinney Vento" href="https://www.senecar7.com/homeless"><span>Support for students experiencing homelessness</span></a>
 <a class="resource-link" data-search="trauma informed schools Missouri" href="https://dese.mo.gov/college-career-readiness/school-counseling/traumainformed"><span>Trauma-informed schools</span></a></div>
         </section>
-<section class="resource-section" id="safety" aria-labelledby="safety-title">
+<section class="resource-section" id="safety" tabindex="-1" aria-labelledby="safety-title">
           <div class="resource-heading">
             <span class="icon" aria-hidden="true">shield</span>
             <div><h3 id="safety-title">Safety & student rights</h3><p>Find reporting options, district policies, and information on student privacy.</p></div>
@@ -135,21 +137,22 @@
 <a class="resource-link" data-search="family educational rights privacy act" href="https://studentprivacy.ed.gov/ferpa"><span>Student records and privacy (FERPA)</span></a>
 <a class="resource-link" data-search="FERPA federal student privacy" href="https://studentprivacy.ed.gov/?src=fpco"><span>U.S. Department of Education student privacy site</span></a>
 <a class="resource-link" data-search="AOS special education section 504 ADA" href="https://simbli.eboardsolutions.com/Policy/ViewPolicy.aspx?S=331&amp;revid=A2Sx5MdNFc2p0lqsZmvzslshA==&amp;PSID="><span>Accommodations for students with disabilities</span></a>
+<a class="resource-link" data-search="ADA section 504 disability accessible formats documents grievance complaint help" href="#accessibility"><span>Request accessibility help or report a barrier</span></a>
 <a class="resource-link" data-search="safety protocols" href="https://www.senecar7.com/safety"><span>District school safety</span></a></div>
           <div class="detail-block"><h4>Title IX</h4><p>Title IX bars sex discrimination in education programs and activities that get federal funding. The U.S. Department of Education explains your rights and how to file a complaint.</p>
           <a class="resource-link" data-search="sex based discrimination harassment civil rights report" href="https://www.ed.gov/laws-and-policy/civil-rights-laws/title-ix-and-sex-discrimination"><span>Understanding Title IX and filing a complaint</span></a></div>
         </section>
-<section class="resource-section" id="online-courses" aria-labelledby="online-courses-title">
+<section class="resource-section" id="online-courses" tabindex="-1" aria-labelledby="online-courses-title">
           <div class="resource-heading">
             <span class="icon" aria-hidden="true">school</span>
             <div><h3 id="online-courses-title">Online learning (MOCAP)</h3><p>Missouri Course Access and Virtual School Program</p></div>
           </div>
-          <p class="section-copy">MOCAP offers online K–12 courses through approved providers. Contact your school counselor to discuss which courses fit your student’s needs. Seneca R-7 handles registration and payment for eligible students under <a data-search="MOCAP Missouri statute law" href="https://revisor.mo.gov/main/OneSection.aspx?section=161.670">Missouri law (RSMo 161.670)</a> and School Board Policy IGCD.</p>
+          <p class="section-copy">MOCAP offers online K–12 courses through approved providers. Contact your school counselor about individual courses. Seneca R-7 handles registration and payment for approved individual courses under <a data-search="MOCAP Missouri statute law" href="https://revisor.mo.gov/main/OneSection.aspx?section=161.670">Missouri law (RSMo 161.670)</a> and School Board Policy IGCD. For a full-time program, contact the provider directly.</p>
           <div class="resource-grid"><a class="resource-link" data-search="virtual accredited online school state program" href="https://mocap.mo.gov/"><span>Missouri MOCAP website</span></a>
 <a class="resource-link" data-search="virtual classes" href="https://mocap.mo.gov/catalog/"><span>MOCAP course catalogs and providers</span></a>
-<a class="resource-link" data-search="online enrollment directions" href="https://www.senecar7.com/_files/ugd/c7103c_3ac08d5d4c2a4458830d2ecbeaa335e9.pdf"><span>District MOCAP guidance</span><span class="link-kind">PDF</span></a>
-<a class="resource-link" data-search="MOCAP enroll fulltime full time" href="https://www.senecar7.com/_files/ugd/c7103c_8158dc21331b4bb9bf3d51db383d125f.pdf"><span>Full-time enrollment</span><span class="link-kind">PDF</span></a>
-<a class="resource-link" data-search="virtual enrollment application" href="https://www.senecar7.com/_files/ugd/c7103c_8ce55bb4ba534c2382dd467f0ebecfc6.pdf"><span>Enroll in MOCAP</span><span class="link-kind">PDF</span></a></div>
+<a class="resource-link" data-search="online enrollment directions" href="resource-guides.html#mocap"><span>District MOCAP guidance</span></a>
+<a class="resource-link" data-search="MOCAP enroll fulltime full time" href="resource-guides.html#mocap-full-time"><span>Full-time MOCAP enrollment</span></a>
+<a class="resource-link" data-search="virtual enrollment application" href="resource-guides.html#mocap-courses"><span>Enroll in individual MOCAP courses</span></a></div>
           <div class="detail-block"><h4>Talk to your school counselor</h4>
             <ul class="counselor-list"><li><span>High School</span><a data-search="High School MOCAP phone" href="tel:+14177763926" aria-label="High School, 417-776-3926">417-776-3926</a></li>
 <li><span>Junior High</span><a data-search="Junior High MOCAP phone" href="tel:+14177763911" aria-label="Junior High, 417-776-3911">417-776-3911</a></li>
@@ -157,12 +160,12 @@
 <li><span>Elementary</span><a data-search="Elementary MOCAP phone" href="tel:+14177762785" aria-label="Elementary, 417-776-2785">417-776-2785</a></li></ul>
           </div>
         </section>
-<section class="resource-section" id="forms-data" aria-labelledby="forms-data-title">
+<section class="resource-section" id="forms-data" tabindex="-1" aria-labelledby="forms-data-title">
           <div class="resource-heading">
             <span class="icon" aria-hidden="true">query_stats</span>
             <div><h3 id="forms-data-title">Forms, maps & school data</h3><p>Find district forms, campus locations, and public school data.</p></div>
           </div>
-          <div class="resource-grid"><a class="resource-link" data-search="homeschool declaration form homeschooling" href="https://www.senecar7.com/_files/ugd/c7103c_f77f4ff2fbc24a68a0767b9e158edcc2.pdf"><span>Home school declaration form</span><span class="link-kind">PDF</span></a>
+          <div class="resource-grid"><a class="resource-link" data-search="homeschool declaration form homeschooling" href="home-school.html"><span>Home school declaration form</span></a>
 <a class="resource-link" data-search="school closures snow days remote class purpose expectations" href="https://www.senecar7.com/_files/ugd/c7103c_5aa4d88b0a6d46289d65c3eda637aa55.pdf"><span>Alternative Methods of Instruction (AMI)</span><span class="link-kind">PDF</span></a>
 <a class="resource-link" data-search="directions map campuses" href="https://maps.app.goo.gl/8X4CZ5twN3w2sVGs8"><span>District map</span></a>
 <a class="resource-link" data-search="school performance Missouri DESE assessments district data" href="https://apps.dese.mo.gov/MCDS/home.aspx?categoryid=14&amp;view=2"><span>District report card</span></a>
@@ -179,8 +182,19 @@
     </section>
   </main>
 
-  <footer id="contact" class="site-footer">
+  <footer id="contact" class="site-footer" tabindex="-1">
     <div class="wrap">
+      <section class="accessibility-help" id="accessibility" tabindex="-1" aria-labelledby="accessibility-title">
+        <div>
+          <h2 id="accessibility-title">Accessibility help</h2>
+          <p>To report an accessibility barrier or request a document or service in another format, contact the Director of Special Services, the district’s ADA and Section 504 coordinator. Include the page or document name and the format or help you need.</p>
+        </div>
+        <div class="accessibility-contact">
+          <a href="tel:+14177764109">Call Special Services at 417-776-4109</a>
+          <a href="mailto:mramsour@senecar7.com">Email Special Services</a>
+          <a href="resource-guides.html#section-504" data-search="district ADA section 504 public notice disability rights grievance">District Section 504 public notice</a>
+        </div>
+      </section>
       <div class="footer-grid">
         <section aria-labelledby="contact-title" class="footer-contact">
           <h2 id="contact-title">Need help finding something?</h2>
@@ -207,7 +221,7 @@
           <h3>District links</h3>
           <a href="https://www.senecar7.com/athletics" data-search="district sports teams">Athletics</a>
           <a href="https://senecar7.tedk12.com/hire/index.aspx" data-search="district jobs careers employment">Careers</a>
-          <a href="https://www.senecar7.com/_files/ugd/c7103c_373d3e10dc164b06867b7049a43306e7.pdf" data-search="teacher pay salaries">Teacher salary schedule (PDF)</a>
+          <a href="teacher-salary.html" data-search="teacher pay salaries">Teacher salary schedule</a>
           <a href="https://www.senecar7.com/family">Original family resources</a>
           <a href="https://twitter.com/SchoolsSeneca" data-search="district social media twitter x">Seneca Schools on X</a>
         </nav>

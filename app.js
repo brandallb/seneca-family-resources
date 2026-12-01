@@ -14,7 +14,9 @@ primaryNav.addEventListener("click", (event) => {
   const link = event.target.closest("a");
   if (!link || menuToggle.getAttribute("aria-expanded") !== "true") return;
   setMenu(false);
-  if (link.hash && link.pathname === window.location.pathname) menuToggle.focus();
+  if (link.getAttribute("href").startsWith("#")) {
+    document.getElementById(link.hash.slice(1))?.focus({ preventScroll: true });
+  }
 });
 header.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && menuToggle.getAttribute("aria-expanded") === "true") {
@@ -44,15 +46,18 @@ const searchInput = document.querySelector("#resource-search");
 const resultPanel = document.querySelector("#search-results");
 const resultCount = resultPanel.querySelector(".search-count");
 const resultList = resultPanel.querySelector(".search-list");
+const announcement = document.querySelector("#search-announcement");
 
 function normalize(text) {
   return text.toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
 }
 
 const resources = [...document.querySelectorAll("a[data-search]")].map((link) => {
-  const label = link.querySelector("strong, .resource-link > span")?.textContent
+  const linkTitle = link.querySelector("strong, .resource-link > span")?.textContent
     ?? link.getAttribute("aria-label")
     ?? link.innerText.replace(/\s+/g, " ");
+  const kind = link.querySelector(".link-kind")?.textContent;
+  const label = kind ? `${linkTitle} (${kind})` : linkTitle;
   const category = link.closest(".resource-section")?.querySelector("h3").textContent
     ?? (link.closest(".quick-section") ? "Quick links" : "District contacts and links");
 
@@ -71,6 +76,7 @@ function updateResults() {
   resultPanel.hidden = !query;
   if (!query) {
     resultCount.textContent = "";
+    announcement.textContent = "";
     return;
   }
 
@@ -96,6 +102,12 @@ function updateResults() {
   resultCount.textContent = shown.size
     ? `${shown.size} ${shown.size === 1 ? "resource" : "resources"} found`
     : "No resources found. Try a shorter search, such as “menu” or “handbook.”";
+  announcement.textContent = resultCount.textContent;
+}
+
+function dismissResults() {
+  resultPanel.hidden = true;
+  announcement.textContent = "";
 }
 
 search.hidden = false;
@@ -110,12 +122,12 @@ search.addEventListener("keydown", (event) => {
   if (event.key === "Escape" && !resultPanel.hidden) {
     event.preventDefault();
     searchInput.focus();
-    resultPanel.hidden = true;
+    dismissResults();
   }
 });
 search.addEventListener("focusout", (event) => {
-  if (!search.contains(event.relatedTarget)) resultPanel.hidden = true;
+  if (!search.contains(event.relatedTarget)) dismissResults();
 });
 document.addEventListener("pointerdown", (event) => {
-  if (!search.contains(event.target)) resultPanel.hidden = true;
+  if (!search.contains(event.target)) dismissResults();
 });
